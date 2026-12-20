@@ -66,9 +66,19 @@ public class Adapterlist extends RecyclerView.Adapter<Adapterlist.ViewHolder> {
         holder.del.setOnClickListener(view -> {
             deldialog(arrayList.get(position));
         });
-        holder.check.setOnClickListener(view -> {
-            showcomplete(arrayList.get(position),position);
-        });
+        if (context instanceof Donelist) {
+            holder.check.setVisibility(View.GONE);
+            holder.edt.setVisibility(View.GONE);
+        } else {
+            holder.check.setVisibility(View.VISIBLE);
+            holder.check.setOnClickListener(view -> {
+                showcomplete(arrayList.get(position),position);
+            });
+            holder.edt.setVisibility(View.VISIBLE);
+            holder.edt.setOnClickListener(v -> {
+                showcomplete(arrayList.get(position),position);
+            });
+        }
 
     }
 
