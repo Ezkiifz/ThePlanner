@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">ThePlanner</h1>
 
-<p align="center">ThePlanner is a simple offline mobile application with a local SQLite database that helps people manage their planned activities.</p>
+<p align="center">ThePlanner is a simple offline android application with a local SQLite database that helps people manage their planned activities.</p>
 
 ## Screenshots
 ![ThePlanner app display](https://github.com/user-attachments/assets/5e803b80-a0cb-4dae-b34e-1ee6a5c29478)
